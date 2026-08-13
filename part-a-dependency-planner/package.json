@@ -1,0 +1,10 @@
+{
+  "name": "dependency-planner",
+  "version": "1.0.0",
+  "description": "Part A - topological sort based task execution order",
+  "main": "planner.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT"
+}
